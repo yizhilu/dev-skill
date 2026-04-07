@@ -1,0 +1,6 @@
+{
+  "title": "页面加载慢",
+  "content": "用户反馈详情页打开时间过长，需要排查接口耗时。",
+  "contact": "tester@example.com",
+  "source": "web"
+}

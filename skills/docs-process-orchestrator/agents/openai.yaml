@@ -1,0 +1,4 @@
+interface:
+  display_name: "Docs Delivery Orchestrator"
+  short_description: "Run the V2 docs workflow for process control, document generation, development, and testing"
+  default_prompt: "Use $docs-process-orchestrator to inspect or advance the V2 docs workflow for this requirement, making sure documents remain consumable development and testing inputs."
